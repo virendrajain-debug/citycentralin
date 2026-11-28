@@ -358,7 +358,7 @@ export default function Footer() {
               margin: 0,
             }}
           >
-            Founded &amp; led by Alefiya Neharwala
+            Co-Founded &amp; led by Alefiya Neharwala, CMO
           </p>
           <p
             style={{

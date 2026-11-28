@@ -549,7 +549,7 @@ export default function AboutPage() {
                 margin: '16px 0 32px',
               }}
             >
-              Founder &amp; CEO — Social City Central
+              Co-Founder &amp; CMO — Social City Central
             </p>
 
             <p
@@ -561,7 +561,7 @@ export default function AboutPage() {
                 color: 'var(--text-secondary)',
               }}
             >
-              Alefiya Neharwala founded SOCIAL CITY CENTRAL with a single belief — that every
+              Alefiya Neharwala co-founded SOCIAL CITY CENTRAL with a single belief — that every
               business, big or small, deserves a brand people remember. A creative at heart
               and a strategist by discipline, she leads the studio with a relentless focus on
               design, storytelling and measurable growth.
