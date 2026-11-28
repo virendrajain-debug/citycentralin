@@ -358,7 +358,7 @@ export default function About() {
               marginBottom: '16px',
             }}
           >
-            At CITY CENTRAL INDIA, we help businesses create powerful digital identities
+            At SOCIAL CITY CENTRAL, we help businesses create powerful digital identities
             through strategic branding, creative storytelling, AI-powered marketing,
             and high-performance websites.
           </p>

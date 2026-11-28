@@ -98,7 +98,7 @@ export default function Navbar() {
           >
             <img
               src="/logo.png"
-              alt="City Central India"
+              alt="Social City Central"
               className="nav-logo"
               style={{
                 height: '72px',
@@ -268,7 +268,7 @@ export default function Navbar() {
         >
           <img
             src="/logo.png"
-            alt="City Central India"
+            alt="Social City Central"
             className="mobile-logo-img"
             style={{
               height: '60px',

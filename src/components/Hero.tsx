@@ -256,7 +256,7 @@ export default function Hero() {
             marginBottom: '40px',
           }}
         >
-          CITY CENTRAL INDIA helps businesses grow through Branding, Social Media
+          SOCIAL CITY CENTRAL helps businesses grow through Branding, Social Media
           Management, AI Marketing, Creative Content and Website Development.
         </motion.p>
 

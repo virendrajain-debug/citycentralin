@@ -46,7 +46,7 @@ const COMPANY_LINKS = [
 ];
 
 const SOCIAL_LINKS = [
-  { icon: InstagramIcon, href: 'https://instagram.com/citycentralindia', label: 'Instagram' },
+  { icon: InstagramIcon, href: 'https://www.instagram.com/socialcitycentral.in', label: 'Instagram' },
   { icon: MessageCircle, href: WHATSAPP_URL, label: 'WhatsApp' },
   { icon: Phone, href: PHONE_TEL, label: 'Phone' },
   { icon: Mail, href: EMAIL_MAILTO, label: 'Email' },
@@ -103,7 +103,7 @@ export default function Footer() {
               margin: '0 0 16px 0',
             }}
           >
-            CITYCENTRAL.IN
+            SOCIAL CITY CENTRAL
           </motion.h2>
 
           <motion.p
@@ -268,13 +268,7 @@ export default function Footer() {
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
                   <MapPin size={17} color="var(--electric-blue)" style={{ flexShrink: 0, marginTop: '2px' }} />
                   <span style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-                    301/1, Preconco Colony,<br />Indore, Madhya Pradesh
-                  </span>
-                </div>
-                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                  <MapPin size={17} color="var(--electric-blue)" style={{ flexShrink: 0, marginTop: '2px' }} />
-                  <span style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-                    Moneyarc Apartment, D Block,<br />Indore, PIN 452009
+                    Sector D, Sudama Nagar,<br />Indore, Madhya Pradesh
                   </span>
                 </div>
               </div>
@@ -355,7 +349,7 @@ export default function Footer() {
               margin: 0,
             }}
           >
-            &copy; 2026 City Central India. All rights reserved.
+            &copy; 2026 Social City Central. All rights reserved.
           </p>
           <p
             style={{
@@ -364,7 +358,27 @@ export default function Footer() {
               margin: 0,
             }}
           >
-            Founded &amp; led by Divyansh Namdev
+            Founded &amp; led by Alefiya Neharwala
+          </p>
+          <p
+            style={{
+              fontSize: '13px',
+              color: 'var(--text-muted)',
+              margin: 0,
+            }}
+          >
+            Developed by{' '}
+            <a
+              href="https://buildon-seven.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                color: 'var(--electric-blue)',
+                textDecoration: 'none',
+              }}
+            >
+              buildon-seven.vercel.app
+            </a>
           </p>
         </div>
       </div>

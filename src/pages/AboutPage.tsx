@@ -13,8 +13,7 @@ const VALUE_PILLARS = [
 ] as const;
 
 const ADDRESSES = [
-  { label: 'Registered Office', lines: ['301/1, Preconco Colony', 'Indore, Madhya Pradesh, India'] },
-  { label: 'Studio Address', lines: ['Moneyarc Apartment, D Block', 'Indore, PIN 452009, India'] },
+  { label: 'Our Address', lines: ['Sector D, Sudama Nagar', 'Indore, Madhya Pradesh, India'] },
 ] as const;
 
 function MarqueeRow() {
@@ -49,7 +48,7 @@ function FounderMonogram() {
         transition={{ type: 'spring', stiffness: 120, damping: 14 }}
         className="about-monogram"
       >
-        <span>D</span>
+        <span>A</span>
         <span>N</span>
       </motion.div>
     </div>
@@ -349,7 +348,7 @@ export default function AboutPage() {
                 margin: 0,
               }}
             >
-              City Central India
+              Social City Central
             </motion.p>
           </div>
 
@@ -407,7 +406,7 @@ export default function AboutPage() {
                 transition={{ delay: 0.15, duration: 0.8, ease: ease }}
                 style={{ fontSize: 'clamp(15px, 1.2vw, 18px)', lineHeight: 1.8, color: 'var(--text-secondary)', maxWidth: '720px' }}
               >
-                CITY CENTRAL INDIA helps businesses create powerful digital identities through
+                SOCIAL CITY CENTRAL helps businesses create powerful digital identities through
                 strategic branding, creative storytelling, AI-powered marketing and
                 high-performance websites. We don't chase vanity metrics — we engineer
                 growth systems that convert attention into loyal customers.
@@ -538,7 +537,7 @@ export default function AboutPage() {
                 margin: 0,
               }}
             >
-              Divyansh Namdev
+              Alefiya Neharwala
             </p>
             <p
               style={{
@@ -550,7 +549,7 @@ export default function AboutPage() {
                 margin: '16px 0 32px',
               }}
             >
-              Founder &amp; CEO — City Central India
+              Founder &amp; CEO — Social City Central
             </p>
 
             <p
@@ -562,9 +561,9 @@ export default function AboutPage() {
                 color: 'var(--text-secondary)',
               }}
             >
-              Divyansh Namdev founded CITY CENTRAL INDIA with a single belief — that every
+              Alefiya Neharwala founded SOCIAL CITY CENTRAL with a single belief — that every
               business, big or small, deserves a brand people remember. A creative at heart
-              and a strategist by discipline, he leads the studio with a relentless focus on
+              and a strategist by discipline, she leads the studio with a relentless focus on
               design, storytelling and measurable growth.
             </p>
 

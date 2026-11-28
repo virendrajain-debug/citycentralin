@@ -2,11 +2,11 @@ export const HOME_ROUTE = '#/';
 export const ABOUT_ROUTE = '#/about';
 export const NAVBAR_HEIGHT = 80;
 
-export const PHONE_DISPLAY = '+91 88896 77419';
-export const PHONE_TEL = 'tel:+918889677419';
-export const WHATSAPP_URL = 'https://wa.me/918889677419';
-export const EMAIL_DISPLAY = 'citycentralindia@gmail.com';
-export const EMAIL_MAILTO = 'mailto:citycentralindia@gmail.com';
+export const PHONE_DISPLAY = '+91 88896 77987';
+export const PHONE_TEL = 'tel:+918889677987';
+export const WHATSAPP_URL = 'https://wa.me/918889677987';
+export const EMAIL_DISPLAY = 'work@socialcitycentral.in';
+export const EMAIL_MAILTO = 'mailto:work@socialcitycentral.in';
 
 export type Route = 'home' | 'about';
 
