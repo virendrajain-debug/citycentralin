@@ -369,7 +369,7 @@ export default function Footer() {
           >
             Developed by{' '}
             <a
-              href="https://buildon-seven.vercel.app"
+              href="https://apexculturemedia.com"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -377,7 +377,7 @@ export default function Footer() {
                 textDecoration: 'none',
               }}
             >
-              buildon-seven.vercel.app
+              apexculturemedia.com
             </a>
           </p>
         </div>
